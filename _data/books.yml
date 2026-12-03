@@ -85,6 +85,11 @@
   author: "Frank Herbert"
   isbn13: 9780593098240
   rating: 3
+- name: "Children of Time"
+  author: "Adrian Tchaikovsky"
+  isbn13: 9781447273301
+  rating: 5
+  read: 2026
 - name: "Clean Code"
   author: "Robert C. Martin"
   isbn13: 9780132350884
@@ -589,6 +594,10 @@
   author: "J.R.R. Tolkien"
   isbn13: 9780345240347
   rating: 5
+- name: "The Seventh Voyage"
+  author: "Stanisław Lem"
+  isbn13: 9780241752265
+  rating: 3
 - name: "The Signal and the Noise"
   author: "Nate Silver"
   isbn13: 9781846147524
