@@ -341,3 +341,18 @@
   country_code: CH
   dates: [2026-03-18]
   openskimap_object: 669b5ff8d29a5a73f293dec2f318ed7554c32511
+- name: Nauders
+  coordinates: [46.867472, 10.523923]
+  country_code: AT
+  dates: [2026-12-19]
+  openskimap_object: 8ebb23da67e4e5ad4059d78ad442e7694eccfb2f
+- name: Schöneben
+  coordinates: [46.795460, 10.478448]
+  country_code: IT
+  dates: [2026-12-20, 2026-12-21]
+  openskimap_object: 8ba91e97233bc526702e679b13a0ce110bad3f6a
+- name: Sonnenkopf
+  coordinates: [47.122465, 10.081205]
+  country_code: AT
+  dates: [2026-12-22]
+  openskimap_object: 3ab1f00071a8139f49182b9e7e68ecd37c35ecfc
